@@ -7,7 +7,7 @@ const allowedProjects = new Set([
 ]);
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/u;
-const phonePattern = /^[+0-9().\s-]{7,30}$/u;
+const phonePattern = /^\+?[0-9][0-9().\s-]{5,28}[0-9]$/u;
 
 export function validateContactData({ name, email, phone, project, message }) {
   const values = {
