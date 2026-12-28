@@ -1,0 +1,10 @@
+{
+  "name": "sb-studio-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-site.mjs",
+    "lint": "node --check script.js && node --check contact-form.mjs && node --check scripts/check-site.mjs && node --check tests/contact-form.test.mjs",
+    "test": "node --test"
+  }
+}
