@@ -63,6 +63,6 @@ if (contactForm) {
     );
 
     if (feedback) feedback.textContent = "Votre application e-mail va s'ouvrir avec votre demande préremplie.";
-    window.location.href = `mailto:sbeldjoudi869@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:sbeldjoudi859@gmail.com?subject=${subject}&body=${body}`;
   });
 }
