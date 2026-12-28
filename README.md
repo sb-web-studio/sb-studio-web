@@ -27,7 +27,7 @@ Site vitrine statique pour **Sb studio web**, prêt à être publié avec GitHub
 
 ## Important : formulaire de contact
 
-GitHub Pages héberge des fichiers statiques et ne traite pas les formulaires côté serveur. Le formulaire de cette version ouvre l'application e-mail du visiteur avec un message prérempli adressé à `sbeldjoudi869@gmail.com`. Pour recevoir les demandes sans dépendre de l'application e-mail du visiteur, il faudra connecter ultérieurement un service de formulaire ou un backend.
+GitHub Pages héberge des fichiers statiques et ne traite pas les formulaires côté serveur. Le formulaire de cette version ouvre l'application e-mail du visiteur avec un message prérempli adressé à `sbeldjoudi859@gmail.com`. Pour recevoir les demandes sans dépendre de l'application e-mail du visiteur, il faudra connecter ultérieurement un service de formulaire ou un backend.
 
 ## Avant la mise en ligne
 
